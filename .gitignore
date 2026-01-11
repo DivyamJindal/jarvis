@@ -1,0 +1,49 @@
+# Xcode
+.DS_Store
+*.swp
+*.lock
+*~
+
+# Xcode specific
+build/
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+project.xcworkspace/
+xcuserdata/
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.env.local
+
+# Local configuration
+jarvis-backend/.env
+Jarvis/Resources/Porcupine/*.ppn
+Jarvis/Resources/Porcupine/*.pv
+**/*.ppn
+**/*.pv
+
+# Logs
+*.log
+/tmp/jarvis.log
+
+# Temporary files
+*.profraw
+cad_outputs/
+browser_outputs/
